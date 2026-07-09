@@ -1,6 +1,7 @@
-using MariaBolachasProdutos.Services;
 using MariaBolachasProdutos.Database;
 using Microsoft.EntityFrameworkCore;
+using MariaBolachasProdutos.Services.BolachasPasta;
+using MariaBolachasProdutos.Services.RoscasPasta;
 
 var builder = WebApplication.CreateBuilder(args);
 

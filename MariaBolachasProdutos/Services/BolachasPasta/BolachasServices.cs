@@ -1,6 +1,6 @@
 using System;
 
-namespace MariaBolachasProdutos.Services;
+namespace MariaBolachasProdutos.Services.BolachasPasta;
 
 // Classe que lida apenas com produtos, sem se preocupar com a API ou o Controller
 public class BolachasServices : IBolachasInterface

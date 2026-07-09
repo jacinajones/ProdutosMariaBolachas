@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace MariaBolachasProdutos.Services;
+namespace MariaBolachasProdutos.Services.RoscasPasta;
 
 public interface IRoscasEPaesInterface
 {

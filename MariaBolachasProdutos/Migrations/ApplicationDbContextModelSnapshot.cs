@@ -16,7 +16,7 @@ namespace MariaBolachasProdutos.Migrations
 #pragma warning disable 612, 618
             modelBuilder.HasAnnotation("ProductVersion", "10.0.9");
 
-            modelBuilder.Entity("Alimento", b =>
+            modelBuilder.Entity("Bolachas", b =>
                 {
                     b.Property<int>("Id")
                         .ValueGeneratedOnAdd()
@@ -35,6 +35,30 @@ namespace MariaBolachasProdutos.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Alimentos");
+                });
+
+            modelBuilder.Entity("RoscasEPaes", b =>
+                {
+                    b.Property<int>("ID")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("INTEGER");
+
+                    b.Property<decimal>("Preco")
+                        .HasColumnType("TEXT");
+
+                    b.Property<decimal>("Quantidade")
+                        .HasColumnType("TEXT");
+
+                    b.Property<string>("Sabor")
+                        .IsRequired()
+                        .HasColumnType("TEXT");
+
+                    b.Property<char>("Tamanho")
+                        .HasColumnType("TEXT");
+
+                    b.HasKey("ID");
+
+                    b.ToTable("Roscas");
                 });
 #pragma warning restore 612, 618
         }

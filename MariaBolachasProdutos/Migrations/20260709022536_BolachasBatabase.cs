@@ -5,7 +5,7 @@
 namespace MariaBolachasProdutos.Migrations
 {
     /// <inheritdoc />
-    public partial class MariaBolachasTabela : Migration
+    public partial class BolachasBatabase : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
@@ -24,6 +24,22 @@ namespace MariaBolachasProdutos.Migrations
                 {
                     table.PrimaryKey("PK_Alimentos", x => x.Id);
                 });
+
+            migrationBuilder.CreateTable(
+                name: "Roscas",
+                columns: table => new
+                {
+                    ID = table.Column<int>(type: "INTEGER", nullable: false)
+                        .Annotation("Sqlite:Autoincrement", true),
+                    Sabor = table.Column<string>(type: "TEXT", nullable: false),
+                    Tamanho = table.Column<char>(type: "TEXT", nullable: false),
+                    Preco = table.Column<decimal>(type: "TEXT", nullable: false),
+                    Quantidade = table.Column<decimal>(type: "TEXT", nullable: false)
+                },
+                constraints: table =>
+                {
+                    table.PrimaryKey("PK_Roscas", x => x.ID);
+                });
         }
 
         /// <inheritdoc />
@@ -31,6 +47,9 @@ namespace MariaBolachasProdutos.Migrations
         {
             migrationBuilder.DropTable(
                 name: "Alimentos");
+
+            migrationBuilder.DropTable(
+                name: "Roscas");
         }
     }
 }

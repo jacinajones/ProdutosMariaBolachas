@@ -1,5 +1,4 @@
-﻿
-namespace MariaBolachasProdutos.Services
+﻿namespace MariaBolachasProdutos.Services.RoscasPasta
 {
     public class RoscasEPaesServices : IRoscasEPaesInterface
     {

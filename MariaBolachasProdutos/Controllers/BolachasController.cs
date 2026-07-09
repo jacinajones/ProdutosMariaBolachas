@@ -1,4 +1,4 @@
-using MariaBolachasProdutos.Services;
+using MariaBolachasProdutos.Services.BolachasPasta;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
