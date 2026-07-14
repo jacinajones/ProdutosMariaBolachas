@@ -9,6 +9,6 @@ public class ApplicationDbContext : DbContext
     {
     }
 
-    public DbSet<Bolachas> Alimentos { get; set; }
-    public DbSet<RoscasEPaes> Roscas { get; set; }
+    public DbSet<Bolachas> Bolachas { get; set; }
+    public DbSet<RoscasEPaes> RoscasEPaes { get; set; }
 }

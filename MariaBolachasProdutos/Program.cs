@@ -15,7 +15,10 @@ builder.Services.AddSwaggerGen();
 
 // Adiciona a injeção de dependência para a interface IAlimentosService e a implementação ProdutosService
 builder.Services.AddScoped<IBolachasInterface, BolachasServices>();
-builder.Services.AddScoped<IRoscasEPaesInterface, RoscasEPaesServices>();
+builder.Services.AddScoped<IRoscasEPaesInterface, RoscasEPaesDatabaseService>();
+
+
+
 
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
     options.UseSqlite("Data Source = Produtos.db"));
